@@ -7,7 +7,7 @@ Generate or edit Qwen Image results and retrieve the same accepted task. This in
 
 ## Current version and install source
 
-This source version is **0.1.5** and bundles the Qwen Image product icon. Check [GitHub Releases](https://github.com/AceDataCloud/QwenImageComfyUI/releases) for its author ZIP before installing it. As of 2026-12-06, Registry default **0.1.4** is Flagged and **0.1.2** is Active; an author ZIP is not a Registry approval.
+This source version is **0.1.6** and bundles the Qwen Image product icon. Check [GitHub Releases](https://github.com/AceDataCloud/QwenImageComfyUI/releases) for its author ZIP before installing it. As of 2026-12-06, Registry default **0.1.5** is Pending, **0.1.4** is Flagged, and **0.1.2** is Active; an author ZIP is not a Registry approval.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/qwen-image/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
