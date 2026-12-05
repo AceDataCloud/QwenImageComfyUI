@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 — 2026-12-06
+
+- Restore the existing Qwen Image product artwork.
+- Keep author packaging and Registry approval separate.
+
 ## 0.1.5 — 2026-12-06
 
 - Align the packaged product icon with the existing product artwork.
